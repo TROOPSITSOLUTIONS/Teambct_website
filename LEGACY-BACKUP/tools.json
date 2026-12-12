@@ -1,0 +1,750 @@
+{
+  "siteConfig": {
+    "siteName": "Team BCT",
+    "logoIcon": "fa-shield-halved",
+    "logoUrl": "teambctlogo.png",
+    "telegramUrl": "https://t.me/bct_gram",
+    "announcementText": "🔥 Stay Updated with Cybersecurity, AI Tools, Earning Opportunities, Free Courses and Exclusive Digital Updates.\n\n🚀 Join Our Telegram Channel Now!",
+    "showAnnouncement": true,
+    "popularTools": [
+      {
+        "title": "Credit Card Generator",
+        "link": "cc-gen.html"
+      },
+      {
+        "title": "Live CC Checker",
+        "link": "cc-checker.html"
+      },
+      {
+        "title": "BIN Share",
+        "link": "bin-share.html"
+      },
+      {
+        "title": "Bin Finder",
+        "link": "bin-finder.html"
+      }
+    ]
+  },
+  "modalConfig": {
+    "showModal": true,
+    "title": "🚀 Join Our Telegram Channel",
+    "description": "🔥 Get Latest Cybersecurity Updates, Netflix, Gemini, ChatGPT, FB BIN Methods, Earning Opportunities & Free Courses.\n\n🚀 Join Our Telegram Channel Now!",
+    "buttonText": "Join Telegram Now",
+    "buttonUrl": "https://t.me/bct_gram"
+  },
+  "themeConfig": {
+    "bgColor": "#030000",
+    "headerBg": "#000000",
+    "cardBg": "#070000",
+    "borderColor": "#3a0808",
+    "textMain": "#ffffff",
+    "textMuted": "#a1a1aa",
+    "accentBlue": "#dc2626",
+    "popularPurple": "#0a0000",
+    "popularText": "#fecaca"
+  },
+  "navigationMenu": [
+    {
+      "title": "Home",
+      "link": "/",
+      "icon": "fa-house",
+      "id": "nav-0-1780240422274"
+    },
+    {
+      "title": "Official Telegram",
+      "link": "https://t.me/bct_gram",
+      "icon": "fa-paper-plane",
+      "id": "nav-2-1780240422274"
+    },
+    {
+      "title": "About Us",
+      "link": "/about.html",
+      "icon": "fa-circle-info",
+      "id": "nav-1-1780240422274"
+    },
+    {
+      "id": "nav-1793213336683",
+      "title": "Our Services",
+      "link": "our-service.html",
+      "icon": "fa-handshake"
+    },
+    {
+      "id": "nav-1794511495967",
+      "title": "Our Courses",
+      "link": "our-courses.html",
+      "icon": "fa-graduation-cap"
+    }
+  ],
+  "toolSections": [
+    {
+      "id": "cat-0-1780240422274",
+      "categoryTitle": "Carding Tools",
+      "categoryDescription": "Best tools for BIN checking, generating, and tracking.",
+      "tools": [
+        {
+          "title": "BIN Checker",
+          "icon": "fa-solid fa-magnifying-glass-dollar",
+          "color": "color-blue",
+          "link": "bin-checker.html",
+          "id": "tool-0-1-pflunmevs"
+        },
+        {
+          "id": "tool-1781079646015",
+          "title": "CC Checker",
+          "link": "cc-checker.html",
+          "icon": "fab fa-cc-visa",
+          "color": "color-orange"
+        },
+        {
+          "title": "CC Generator",
+          "icon": "fa-credit-card",
+          "color": "color-pink",
+          "link": "cc-gen.html",
+          "id": "tool-0-0-i22xa71am"
+        },
+        {
+          "title": "BIN Share",
+          "icon": "fa-solid fa-share-nodes",
+          "color": "color-purple",
+          "link": "bin-share.html",
+          "id": "tool-0-3-kc8mmgc2g"
+        },
+        {
+          "title": "BIN Finder",
+          "icon": "fa-magnifying-glass-dollar",
+          "color": "color-orange",
+          "link": "bin-finder.html",
+          "id": "tool-0-2-kwer3d6mm"
+        }
+      ]
+    },
+    {
+      "id": "cat-1780247156861",
+      "categoryTitle": "Website Management Tools",
+      "categoryDescription": "If you struggle to get more traffic and enhance your website performance, use these website management tools",
+      "tools": [
+        {
+          "id": "tool-1780247238782",
+          "title": "Website Status Checker",
+          "link": "website-status-checker.html",
+          "icon": "fa-solid fa-server",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1780247341037",
+          "title": "Website Speed Checker",
+          "link": " website-speed-checker.html",
+          "icon": "fa-solid fa-gauge-high",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1780247287057",
+          "title": "What Is My User Agent",
+          "link": "what-is-my-user-agent.html",
+          "icon": "fa-solid fa-laptop-code",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1786902937009",
+          "title": "Web Cloner",
+          "link": "web-cloner.html",
+          "icon": "fa-solid fa-code-branch",
+          "color": "color-pink"
+        }
+      ]
+    },
+    {
+      "id": "cat-1780247531093",
+      "categoryTitle": "Images Tools",
+      "categoryDescription": "Convert and optimize your WebP, JPG, and PNG images locally inside your browser.",
+      "tools": [
+        {
+          "id": "tool-1780247673527",
+          "title": "Image to Base64 Converter",
+          "link": "image-to-base64.html",
+          "icon": "fa-solid fa-file-code",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781082974910",
+          "title": "WebP to All Converter",
+          "link": "WebP to All Convertor.html",
+          "icon": "fa-solid fa-images",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781083003422",
+          "title": "JPG to All Converter",
+          "link": "JPG to All Converter.html",
+          "icon": "fa-solid fa-image",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781083029661",
+          "title": "PNG to All Converter",
+          "link": "png to all converter.html",
+          "icon": "fa-solid fa-file-image",
+          "color": "color-green"
+        }
+      ]
+    },
+    {
+      "id": "cat-1780324737967",
+      "categoryTitle": "Online Calculators",
+      "categoryDescription": "High-precision math solvers, number systems, and storage unit converters.",
+      "tools": [
+        {
+          "id": "tool-1780324777342",
+          "title": "Age Calculator",
+          "link": "age-calculator.html",
+          "icon": "fas fa-calendar-days",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1780324807404",
+          "title": "Discount Calculator",
+          "link": "discount-calculator.html",
+          "icon": "fas fa-tags",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781079234152",
+          "title": "Number to Roman Converter",
+          "link": "NUMBER TO ROMAN CONVERTER.html",
+          "icon": "fa-arrow-right-arrow-left",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1780324874660",
+          "title": "Loan Calculator",
+          "link": "loan-calculator.html",
+          "icon": "fa-hand-holding-dollar",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781079192249",
+          "title": "Average Calculator",
+          "link": "average-calculator.html",
+          "icon": "fa-solid fa-chart-simple",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781079272824",
+          "title": "Roman to Number Converter",
+          "link": "ROMAN TO NUMBER CONVERTER.html",
+          "icon": "fa-arrow-right-arrow-left",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781079302664",
+          "title": "Data Storage Converter",
+          "link": "DATA STORAGE CONVERTER.html",
+          "icon": "fa-solid fa-hard-drive",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781079363280",
+          "title": "Currency Converter",
+          "link": "CURRENCY CONVERTER.html",
+          "icon": "fa-solid fa-money-bill-transfer",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781079331848",
+          "title": "Number System Converter",
+          "link": "NUMBER SYSTEM CONVERTER.html",
+          "icon": "fa-solid fa-up-down-left-right",
+          "color": "color-purple"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781075561990",
+      "categoryTitle": "Text Content Tools",
+      "categoryDescription": "Best tools for text formatting, manipulation, case conversion, and word counting.",
+      "tools": [
+        {
+          "id": "tool-1781075640783",
+          "title": "Font Generator",
+          "link": "font gen.html\t",
+          "icon": "fa-solid fa-font",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781075722837",
+          "title": "Text to Slug Converter",
+          "link": "text to slug.html",
+          "icon": "fa-solid fa-link",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781075797029",
+          "title": "Text Repeater",
+          "link": "text repeater.html",
+          "icon": "fa-solid fa-repeat",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781075826037",
+          "title": "Case Converter",
+          "link": "case converter.html",
+          "icon": "fa-solid fa-text-height",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781075856381",
+          "title": "Word Counter",
+          "link": "Word Counter.html",
+          "icon": "fa-solid fa-spell-check",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1781075895982",
+          "title": "Text Line Remover",
+          "link": "text Line Remover.html\t",
+          "icon": "fa-solid fa-scissors",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781083465172",
+          "title": "Text Modifier",
+          "link": "Text Modifier.html",
+          "icon": "fa-solid fa-pen-to-square",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1786903232412",
+          "title": "Colour Picker",
+          "link": "Color Picker.html",
+          "icon": "fa-solid fa-eye-dropper",
+          "color": "color-purple"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781075988045",
+      "categoryTitle": "JSON Utilities",
+      "categoryDescription": "Advanced utilities to view, format, validate, edit, and minify JSON dataset structure.",
+      "tools": [
+        {
+          "id": "tool-1781076017157",
+          "title": "JSON Viewer",
+          "link": "JSON VIEWER.html",
+          "icon": "fa-solid fa-eye",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781076051317",
+          "title": "JSON Formatter",
+          "link": "JSON FORMATTER.html",
+          "icon": "fa-solid fa-indent",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781076114189",
+          "title": "JSON Minifier",
+          "link": "Json Minifier.html",
+          "icon": "fa-solid fa-compress",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781076084901",
+          "title": "JSON Validator",
+          "link": "JSON VALIDATOR.html",
+          "icon": "fa-solid fa-clipboard-check",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781076164085",
+          "title": "Tree-View JSON Editor",
+          "link": "Tree-View JSON Editor.html",
+          "icon": "fa-solid fa-sitemap",
+          "color": "color-purple"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781076264366",
+      "categoryTitle": "Encoder / Decoder Tools",
+      "categoryDescription": "Fast and secure web utilities for URL and Base64 encryption and translation.",
+      "tools": [
+        {
+          "id": "tool-1781076289166",
+          "title": "URL Encoder",
+          "link": "url encode.html",
+          "icon": "fa-solid fa-shield",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781077055869",
+          "title": "Base64 Encoder",
+          "link": "B64 Encoder.html",
+          "icon": "fa-solid fa-arrow-right-to-bracket",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781077088676",
+          "title": "Base64 Decoder",
+          "link": "Base64 Dec.html",
+          "icon": "fa-solid fa-arrow-right-from-bracket",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781076321742",
+          "title": "URL Decoder",
+          "link": "url decoder.html",
+          "icon": "fa-solid fa-key",
+          "color": "color-blue"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781077246908",
+      "categoryTitle": "File Format Converters",
+      "categoryDescription": "Seamless cross-conversion between XML, JSON, CSV, and TSV data formats.",
+      "tools": [
+        {
+          "id": "tool-1781077345019",
+          "title": "JSON to XML Converter",
+          "link": "JSON to XML Converter.html",
+          "icon": "fa-solid fa-file-export",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781077385020",
+          "title": "XML to JSON Converter",
+          "link": "xml to json came converter.html",
+          "icon": "fa-solid fa-file-import",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781077415819",
+          "title": "JSON to CSV Converter",
+          "link": "JSON to CSV Converter.html",
+          "icon": "fa-solid fa-file-csv",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781077442828",
+          "title": "CSV to JSON Converter",
+          "link": "CSV to JSON Converter.html",
+          "icon": "fa-solid fa-file-excel",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781077470092",
+          "title": "JSON to TSV Converter",
+          "link": "json to tsv.html\t",
+          "icon": "fa-solid fa-table",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781077507548",
+          "title": "TSV to JSON Converter",
+          "link": "TSV to JSON Converter.html",
+          "icon": "fa-solid fa-table-list",
+          "color": "color-green"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781078071756",
+      "categoryTitle": "Web Programming Utilities",
+      "categoryDescription": "Beautify, format, obfuscate, and optimize HTML, CSS, and JavaScript source code.",
+      "tools": [
+        {
+          "id": "tool-1781078109416",
+          "title": "HTML Decoder",
+          "link": "HTML Decode.html",
+          "icon": "fa-solid fa-file-code",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781078137540",
+          "title": "HTML Encoder",
+          "link": "HTML Encode.html",
+          "icon": "fa-solid fa-code",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781078378004",
+          "title": "HTML Beautifier",
+          "link": "HTML Beautifier.html",
+          "icon": "fa-solid fa-wand-magic-sparkles",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781078407051",
+          "title": "HTML Minifier ",
+          "link": "HTML Minifier.html",
+          "icon": "fa-solid fa-minimize",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781078455899",
+          "title": "CSS BEAUTIFIER",
+          "link": "CSS BEAUTIFIER.html",
+          "icon": "fa-solid fa-wand-magic-sparkles",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1781078603722",
+          "title": "CSS Minifier",
+          "link": "CSS MINIFIER.html",
+          "icon": "fa-solid fa-compress",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1781078655826",
+          "title": "JavaScript Beautifier",
+          "link": "Javascript Beautifier.html",
+          "icon": "fa-solid fa-gears",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781078699242",
+          "title": "Javascript Minifier",
+          "link": "Javascript Minifier.html",
+          "icon": "fa-solid fa-bolt-lightning",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781079045881",
+          "title": "JavaScript Deobfuscator",
+          "link": "Javascript DeObfuscator.html",
+          "icon": "fa-solid fa-magnifying-glass",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1781079010233",
+          "title": "JavaScript Obfuscator",
+          "link": "Javascript Obfuscator.html",
+          "icon": "fa-solid fa-mask",
+          "color": "color-blue"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781079486671",
+      "categoryTitle": "Generator Utilities",
+      "categoryDescription": "Generate secure custom QR code, passwords, modify color formats, and format text assets.",
+      "tools": [
+        {
+          "id": "tool-1786901954345",
+          "title": "Random Address Gen",
+          "link": "Random Address Gen.html",
+          "icon": "fa-solid fa-map-location-dot",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1786902857049",
+          "title": "Ip Locator",
+          "link": "Ip Locator.html",
+          "icon": "fa-solid fa-globe",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781083222020",
+          "title": "Password Generator",
+          "link": "PASSWORD GENERATOR.html",
+          "icon": "fa-solid fa-shield-halved",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781079517639",
+          "title": "QR Code Generator",
+          "link": "Qr Code Gen.html",
+          "icon": "fa-solid fa-qrcode",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1786904314403",
+          "title": "Temp Mail",
+          "link": "Temp Mail.html",
+          "icon": "fa-solid fa-envelope",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781083199981",
+          "title": "Color Converter",
+          "link": "colour Converter.html",
+          "icon": "fa-solid fa-palette",
+          "color": "color-blue"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781081621817",
+      "categoryTitle": "Unit Converter Tools",
+      "categoryDescription": "Convert between physical units like speed, pace, length, area, weight, and temperature.",
+      "tools": [
+        {
+          "id": "tool-1781081677258",
+          "title": "Speed Converter",
+          "link": "Speed Converter.html",
+          "icon": "fa-solid fa-gauge-high",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781081703456",
+          "title": "Pace Converter",
+          "link": "Pace Converter.html",
+          "icon": "fa-solid fa-person-running",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781081737136",
+          "title": "Length Converter",
+          "link": "Length Converter.html",
+          "icon": "fa-solid fa-ruler-combined",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781081817081",
+          "title": "Area Converter",
+          "link": "Area Converter.html",
+          "icon": "fa-solid fa-vector-square",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781081843089",
+          "title": "Time Converter",
+          "link": "Time Converter.html",
+          "icon": "fa-solid fa-clock",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1781081869434",
+          "title": "Weight Converter",
+          "link": "Weight Converter.html",
+          "icon": "fa-solid fa-weight-hanging",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781081907312",
+          "title": "Volume Converter\t",
+          "link": "Volume Converter.html",
+          "icon": "fa-solid fa-droplet",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781081956953",
+          "title": "Temperature Converter",
+          "link": "Temperature Converter.html",
+          "icon": "fa-solid fa-thermometer",
+          "color": "color-green"
+        },
+        {
+          "id": "tool-1781081932393",
+          "title": "Angle Converter",
+          "link": "ANGLE CONVERTER.html",
+          "icon": "fa-solid fa-compass-drafting",
+          "color": "color-orange"
+        }
+      ]
+    },
+    {
+      "id": "cat-1781081998080",
+      "categoryTitle": "Electrical & Physics Converters",
+      "categoryDescription": "Convert scientific metrics including frequency, voltage, power, energy, and electrical currents.",
+      "tools": [
+        {
+          "id": "tool-1781082188569",
+          "title": "Frequency Converter",
+          "link": "FREQUENCY CONVERTER.html",
+          "icon": "fa-solid fa-wave-square",
+          "color": "color-pink"
+        },
+        {
+          "id": "tool-1781082236192",
+          "title": "Voltage Converter",
+          "link": "VOLTAGE CONVERTER.html",
+          "icon": "fa-solid fa-bolt-lightning",
+          "color": "color-blue"
+        },
+        {
+          "id": "tool-1781082290240",
+          "title": "Current Converter",
+          "link": "Current Converter.html",
+          "icon": "fa-solid fa-plug-circle-bolt",
+          "color": "color-purple"
+        },
+        {
+          "id": "tool-1781082263712",
+          "title": "Power Converter",
+          "link": "Power Converter.html",
+          "icon": "fa-solid fa-plug",
+          "color": "color-orange"
+        },
+        {
+          "id": "tool-1781082346416",
+          "title": "Charge Converter",
+          "link": "Charge Converter.html",
+          "icon": "fa-solid fa-battery-three-quarters",
+          "color": "color-cyan"
+        },
+        {
+          "id": "tool-1781082313896",
+          "title": "Energy Converter",
+          "link": "ENERGY CONVERTER.html",
+          "icon": "fa-solid fa-fire-flame-curved",
+          "color": "color-green"
+        }
+      ]
+    },
+    {
+      "id": "cat-1786904217862",
+      "categoryTitle": "Reporting Tools",
+      "categoryDescription": "Tools for reporting, analyzing, and managing security threats, abuse, and suspicious activities",
+      "tools": [
+        {
+          "id": "tool-1786904258410",
+          "title": "Threat Reporter Pro",
+          "link": "threat-reporter-pro.html",
+          "icon": "fa-solid fa-bug",
+          "color": "color-pink"
+        }
+      ]
+    }
+  ],
+  "footerConfig": {
+    "aboutText": "Bangladesh Cyber Tribe (BCT) is a cybersecurity learning community that promotes ethical hacking skills, digital safety awareness, and tech education through updates, guides, and training resources.",
+    "copyrightText": "Copyrights © 2026. All Rights Reserved by NexFly IT.",
+    "columns": [
+      {
+        "title": "Support",
+        "links": [
+          {
+            "title": "Home",
+            "url": "#"
+          },
+          {
+            "title": "About",
+            "url": "about.html"
+          },
+          {
+            "title": "FAQs",
+            "url": "FAQs.html"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "title": "Knowledge Center",
+            "url": "knowledge-center.html"
+          },
+          {
+            "title": "Terms & Conditions",
+            "url": "TermsConditions.html"
+          },
+          {
+            "title": "Privacy Policy",
+            "url": "privacy-policy.html"
+          }
+        ]
+      }
+    ]
+  }
+}
