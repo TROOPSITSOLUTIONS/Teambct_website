@@ -1,6 +1,6 @@
-# Team BCT Website (v2)
+# BCT IT SOLUTIONS Website (v2)
 
-Professional IT-agency website + free tools for Team BCT / TROOPS IT SOLUTIONS.
+Professional IT-agency website + free tools for BCT IT SOLUTIONS (Bangladesh Cyber Tribe).
 
 - **Stack:** Next.js 14 (App Router) + Supabase (database, auth, row level security)
 - **Public pages:** Home (slider), Services, Service detail with packages, Order, Tools, Tool pages, About, Contact, Privacy, Terms

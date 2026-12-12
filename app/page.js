@@ -5,10 +5,10 @@ import ToolCard from '@/components/ToolCard';
 import { getBanners, getServices, getTools, getFaqs, getTestimonials, getSettings } from '@/lib/data';
 
 const WHY = [
-  ['⚡', 'দ্রুত ও আধুনিক', 'সর্বশেষ প্রযুক্তিতে দ্রুত লোড হওয়া ওয়েবসাইট ও অ্যাপ।'],
-  ['🛡️', 'নিরাপত্তা আগে', 'সাইবার সিকিউরিটির দক্ষতা আছে বলেই আমাদের কাজ নিরাপদ।'],
-  ['📱', 'মোবাইল ফ্রেন্ডলি', 'সব ডিজাইন ফোন, ট্যাবলেট ও কম্পিউটারে সুন্দরভাবে চলে।'],
-  ['🤝', 'পাশে থাকা সাপোর্ট', 'ডেলিভারির পরেও প্রয়োজনে আমরা পাশে আছি।'],
+  ['01', 'দ্রুত ও আধুনিক', 'সর্বশেষ প্রযুক্তিতে দ্রুত লোড হওয়া ওয়েবসাইট ও অ্যাপ।'],
+  ['02', 'নিরাপত্তা আগে', 'সাইবার সিকিউরিটির দক্ষতা আছে বলেই আমাদের কাজ নিরাপদ।'],
+  ['03', 'মোবাইল ফ্রেন্ডলি', 'সব ডিজাইন ফোন, ট্যাবলেট ও কম্পিউটারে সুন্দরভাবে চলে।'],
+  ['04', 'পাশে থাকা সাপোর্ট', 'ডেলিভারির পরেও প্রয়োজনে আমরা পাশে আছি।'],
 ];
 const STEPS = [
   ['১', 'সার্ভিস বেছে নিন', 'আপনার প্রয়োজন অনুযায়ী সার্ভিস ও প্যাকেজ বাছাই করুন।'],
@@ -26,18 +26,27 @@ export default async function Home() {
     <>
       <HeroSlider slides={banners} />
 
+      <div className="container">
+        <div className="stats">
+          <div><b>{services.length}</b><span>প্রফেশনাল সার্ভিস</span></div>
+          <div><b>{tools.length}+</b><span>ফ্রি অনলাইন টুলস</span></div>
+          <div><b>100%</b><span>মোবাইল ফ্রেন্ডলি</span></div>
+          <div><b>24/7</b><span>অনলাইন অর্ডার</span></div>
+        </div>
+      </div>
+
       <section className="section container">
-        <div className="head"><span className="kicker">আমাদের সেবা</span><h2>আমরা যা যা করি</h2><p className="muted">আপনার ব্যবসার ডিজিটাল প্রয়োজনের সবকিছু এক জায়গায়।</p></div>
+        <div className="head"><span className="kicker">আমাদের সেবা</span><h2>আমরা যা <span className="grad">যা করি</span></h2><p className="muted">আপনার ব্যবসার ডিজিটাল প্রয়োজনের সবকিছু এক জায়গায়।</p></div>
         <div className="grid g3">{services.map((x) => <ServiceCard key={x.id} s={x} />)}</div>
         <div className="center mt"><Link href="/services" className="btn btn-ghost">সব সার্ভিস দেখুন</Link></div>
       </section>
 
       <section className="section alt">
         <div className="container">
-          <div className="head"><span className="kicker">কেন আমরা</span><h2>Team BCT কেন বেছে নেবেন?</h2></div>
+          <div className="head"><span className="kicker">কেন আমরা</span><h2>BCT IT SOLUTIONS কেন বেছে নেবেন?</h2></div>
           <div className="grid g4">
             {WHY.map(([i, t, d]) => (
-              <div className="card" key={t}><div className="ico">{i}</div><h3>{t}</h3><p className="muted">{d}</p></div>
+              <div className="card" key={t}><div className="pt">{i}</div><h3>{t}</h3><p className="muted">{d}</p></div>
             ))}
           </div>
         </div>

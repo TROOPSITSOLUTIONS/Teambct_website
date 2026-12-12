@@ -6,9 +6,9 @@ import { SITE_URL } from '@/lib/config';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: 'Team BCT | Bangladesh Cyber Tribe — IT সার্ভিস ও ফ্রি টুলস', template: '%s | Team BCT' },
+  title: { default: 'BCT IT SOLUTIONS — প্রফেশনাল আইটি সার্ভিস ও ফ্রি টুলস', template: '%s | BCT IT SOLUTIONS' },
   description: 'ওয়েবসাইট, অ্যাপ, গ্রাফিক ডিজাইন, সোশ্যাল মিডিয়া ও সাইবার সিকিউরিটি সার্ভিস, সাথে ৭০+ ফ্রি অনলাইন টুলস।',
-  openGraph: { type: 'website', siteName: 'Team BCT', images: ['/logo.png'] },
+  openGraph: { type: 'website', siteName: 'BCT IT SOLUTIONS', images: ['/logo.png'] },
   icons: { icon: '/logo.png' },
 };
 
@@ -22,7 +22,7 @@ export default async function RootLayout({ children }) {
         <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
       </head>
       <body>
-        <Header name={s.site_name || 'Team BCT'} />
+        <Header name={s.site_name || 'BCT IT SOLUTIONS'} />
         <main>{children}</main>
         <Footer s={s} />
       </body>

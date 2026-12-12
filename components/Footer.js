@@ -6,7 +6,7 @@ export default function Footer({ s }) {
     <footer className="ftr">
       <div className="container ftr-grid">
         <div>
-          <div className="brand"><img src="/logo.png" alt="" width="38" height="38" /><span>{s.site_name || 'Team BCT'}</span></div>
+          <div className="brand"><img src="/logo.png" alt="" width="38" height="38" /><span>{s.site_name || 'BCT IT SOLUTIONS'}</span></div>
           <p className="muted">{s.about_short}</p>
           <div className="social">
             {s.telegram && <a href={s.telegram} target="_blank" rel="noopener noreferrer">Telegram</a>}
@@ -36,8 +36,8 @@ export default function Footer({ s }) {
         </div>
       </div>
       <div className="container ftr-bottom">
-        <span>© {year} {s.site_name || 'Team BCT'} — Bangladesh Cyber Tribe</span>
-        <span>Developed by TROOPS IT SOLUTIONS</span>
+        <span>© {year} {s.site_name || 'BCT IT SOLUTIONS'} — Bangladesh Cyber Tribe</span>
+        <span>Developed by BCT IT SOLUTIONS</span>
       </div>
     </footer>
   );

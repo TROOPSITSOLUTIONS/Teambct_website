@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { supabase } from '@/lib/browser';
+import ImageField from '@/components/ImageField';
 
 const packsToText = (p) => (Array.isArray(p) ? p : []).map((x) => `${x.name} | ${x.price} | ${(x.features || []).join('; ')}`).join('\n');
 const textToPacks = (t) =>
@@ -94,7 +95,9 @@ export default function CrudManager({ cfg }) {
             <h2 style={{ marginBottom: 16 }}>{edit.id ? 'এডিট করুন' : 'নতুন যোগ করুন'}</h2>
             {cfg.fields.map((f) => (
               <div key={f.k}>
-                {f.t === 'bool' ? (
+                {f.t === 'image' ? (
+                  <ImageField label={f.l} value={edit[f.k]} onChange={(v) => setEdit({ ...edit, [f.k]: v })} />
+                ) : f.t === 'bool' ? (
                   <label><input type="checkbox" checked={!!edit[f.k]} onChange={(e) => setEdit({ ...edit, [f.k]: e.target.checked })} /> {f.l}</label>
                 ) : (
                   <label>{f.l}

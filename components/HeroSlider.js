@@ -17,12 +17,12 @@ export default function HeroSlider({ slides }) {
       <div className="hero-track" style={{ transform: `translateX(-${i * 100}%)` }}>
         {slides.map((s, k) => (
           <div
-            className={'slide v' + (k % 3)}
+            className={'slide v' + (k % 3) + (s.image_url ? ' has-img' : '')}
             key={s.id}
-            style={s.image_url ? { backgroundImage: `linear-gradient(90deg,rgba(3,0,0,.94),rgba(3,0,0,.5)),url(${s.image_url})` } : undefined}
+            style={s.image_url ? { backgroundImage: `linear-gradient(90deg,rgba(7,7,10,.94),rgba(7,7,10,.45)),url(${s.image_url})` } : undefined}
           >
             <div className="container slide-in">
-              <span className="kicker">TEAM BCT</span>
+              <span className="kicker">BCT IT SOLUTIONS</span>
               <h1>{s.title}</h1>
               <p>{s.subtitle}</p>
               <div className="row">

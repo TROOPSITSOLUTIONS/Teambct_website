@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getService, getServices, taka } from '@/lib/data';
+import ServiceCard, { Thumb } from '@/components/ServiceCard';
 
 export async function generateMetadata({ params }) {
   const s = await getService(params.slug);
@@ -15,11 +16,22 @@ export default async function ServicePage({ params }) {
   return (
     <>
       <section className="section container">
-        <Link href="/services" className="muted">← সব সার্ভিস</Link>
-        <div className="head left"><div className="ico big">{s.icon}</div><h1>{s.title}</h1><p className="muted">{s.description || s.short_desc}</p></div>
+        <Link href="/services" className="crumb">← সব সার্ভিস</Link>
+        <div className="svc-hero">
+          <div>
+            <span className="kicker">সার্ভিস</span>
+            <h1>{s.title}</h1>
+            <p className="muted">{s.description || s.short_desc}</p>
+            <div className="row mt">
+              <Link className="btn" href={`/order?service=${s.slug}`}>অর্ডার করুন</Link>
+              {packs.length > 0 && <a className="btn btn-ghost" href="#packages">প্যাকেজ দেখুন</a>}
+            </div>
+          </div>
+          <Thumb s={s} className="pic" />
+        </div>
         {packs.length > 0 && (
           <>
-            <h2>প্যাকেজ ও দাম</h2>
+            <h2 id="packages">প্যাকেজ ও দাম</h2>
             <div className="grid g3 mt">
               {packs.map((p, i) => (
                 <div className={'card pack' + (i === 1 ? ' hot' : '')} key={p.name}>
@@ -38,7 +50,7 @@ export default async function ServicePage({ params }) {
       </section>
       {others.length > 0 && (
         <section className="section alt"><div className="container"><h2>আরও সার্ভিস</h2><div className="grid g3 mt">
-          {others.map((o) => <Link key={o.id} href={'/services/' + o.slug} className="card svc"><div className="ico">{o.icon}</div><h3>{o.title}</h3><p className="muted">{o.short_desc}</p></Link>)}
+          {others.map((o) => <ServiceCard key={o.id} s={o} />)}
         </div></div></section>
       )}
     </>
