@@ -1,0 +1,31 @@
+import './globals.css';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { getSettings } from '@/lib/data';
+import { SITE_URL } from '@/lib/config';
+
+export const metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: { default: 'Team BCT | Bangladesh Cyber Tribe — IT সার্ভিস ও ফ্রি টুলস', template: '%s | Team BCT' },
+  description: 'ওয়েবসাইট, অ্যাপ, গ্রাফিক ডিজাইন, সোশ্যাল মিডিয়া ও সাইবার সিকিউরিটি সার্ভিস, সাথে ৭০+ ফ্রি অনলাইন টুলস।',
+  openGraph: { type: 'website', siteName: 'Team BCT', images: ['/logo.png'] },
+  icons: { icon: '/logo.png' },
+};
+
+export default async function RootLayout({ children }) {
+  const s = await getSettings();
+  return (
+    <html lang="bn">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      </head>
+      <body>
+        <Header name={s.site_name || 'Team BCT'} />
+        <main>{children}</main>
+        <Footer s={s} />
+      </body>
+    </html>
+  );
+}

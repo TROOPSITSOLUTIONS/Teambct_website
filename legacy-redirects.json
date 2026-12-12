@@ -1,0 +1,422 @@
+[
+ {
+  "source": "/ANGLE%20CONVERTER.html",
+  "destination": "/tools/angle-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Area%20Converter.html",
+  "destination": "/tools/area-converter",
+  "permanent": true
+ },
+ {
+  "source": "/B64%20Encoder.html",
+  "destination": "/tools/b64-encoder",
+  "permanent": true
+ },
+ {
+  "source": "/Base64%20Dec.html",
+  "destination": "/tools/base64-dec",
+  "permanent": true
+ },
+ {
+  "source": "/CSS%20BEAUTIFIER.html",
+  "destination": "/tools/css-beautifier",
+  "permanent": true
+ },
+ {
+  "source": "/CSS%20MINIFIER.html",
+  "destination": "/tools/css-minifier",
+  "permanent": true
+ },
+ {
+  "source": "/CSV%20to%20JSON%20Converter.html",
+  "destination": "/tools/csv-to-json-converter",
+  "permanent": true
+ },
+ {
+  "source": "/CURRENCY%20CONVERTER.html",
+  "destination": "/tools/currency-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Charge%20Converter.html",
+  "destination": "/tools/charge-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Color%20Picker.html",
+  "destination": "/tools/color-picker",
+  "permanent": true
+ },
+ {
+  "source": "/Current%20Converter.html",
+  "destination": "/tools/current-converter",
+  "permanent": true
+ },
+ {
+  "source": "/DATA%20STORAGE%20CONVERTER.html",
+  "destination": "/tools/data-storage-converter",
+  "permanent": true
+ },
+ {
+  "source": "/ENERGY%20CONVERTER.html",
+  "destination": "/tools/energy-converter",
+  "permanent": true
+ },
+ {
+  "source": "/FREQUENCY%20CONVERTER.html",
+  "destination": "/tools/frequency-converter",
+  "permanent": true
+ },
+ {
+  "source": "/HTML%20Beautifier.html",
+  "destination": "/tools/html-beautifier",
+  "permanent": true
+ },
+ {
+  "source": "/HTML%20Decode.html",
+  "destination": "/tools/html-decode",
+  "permanent": true
+ },
+ {
+  "source": "/HTML%20Encode.html",
+  "destination": "/tools/html-encode",
+  "permanent": true
+ },
+ {
+  "source": "/HTML%20Minifier.html",
+  "destination": "/tools/html-minifier",
+  "permanent": true
+ },
+ {
+  "source": "/Ip%20Locator.html",
+  "destination": "/tools/ip-locator",
+  "permanent": true
+ },
+ {
+  "source": "/JPG%20to%20All%20Converter.html",
+  "destination": "/tools/jpg-to-all-converter",
+  "permanent": true
+ },
+ {
+  "source": "/JSON%20FORMATTER.html",
+  "destination": "/tools/json-formatter",
+  "permanent": true
+ },
+ {
+  "source": "/JSON%20VALIDATOR.html",
+  "destination": "/tools/json-validator",
+  "permanent": true
+ },
+ {
+  "source": "/JSON%20VIEWER.html",
+  "destination": "/tools/json-viewer",
+  "permanent": true
+ },
+ {
+  "source": "/JSON%20to%20CSV%20Converter.html",
+  "destination": "/tools/json-to-csv-converter",
+  "permanent": true
+ },
+ {
+  "source": "/JSON%20to%20XML%20Converter.html",
+  "destination": "/tools/json-to-xml-converter",
+  "permanent": true
+ },
+ {
+  "source": "/JavaScript%20Beautifier.html",
+  "destination": "/tools/javascript-beautifier",
+  "permanent": true
+ },
+ {
+  "source": "/JavaScript%20Minifier.html",
+  "destination": "/tools/javascript-minifier",
+  "permanent": true
+ },
+ {
+  "source": "/Javascript%20DeObfuscator.html",
+  "destination": "/tools/javascript-deobfuscator",
+  "permanent": true
+ },
+ {
+  "source": "/Javascript%20Obfuscator.html",
+  "destination": "/tools/javascript-obfuscator",
+  "permanent": true
+ },
+ {
+  "source": "/Json%20Minifier.html",
+  "destination": "/tools/json-minifier",
+  "permanent": true
+ },
+ {
+  "source": "/Length%20Converter.html",
+  "destination": "/tools/length-converter",
+  "permanent": true
+ },
+ {
+  "source": "/NUMBER%20SYSTEM%20CONVERTER.html",
+  "destination": "/tools/number-system-converter",
+  "permanent": true
+ },
+ {
+  "source": "/NUMBER%20TO%20ROMAN%20CONVERTER.html",
+  "destination": "/tools/number-to-roman-converter",
+  "permanent": true
+ },
+ {
+  "source": "/PASSWORD%20GENERATOR.html",
+  "destination": "/tools/password-generator",
+  "permanent": true
+ },
+ {
+  "source": "/Pace%20Converter.html",
+  "destination": "/tools/pace-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Power%20Converter.html",
+  "destination": "/tools/power-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Qr%20Code%20Gen.html",
+  "destination": "/tools/qr-code-gen",
+  "permanent": true
+ },
+ {
+  "source": "/ROMAN%20TO%20NUMBER%20CONVERTER.html",
+  "destination": "/tools/roman-to-number-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Random%20Address%20Gen.html",
+  "destination": "/tools/random-address-gen",
+  "permanent": true
+ },
+ {
+  "source": "/Speed%20Converter.html",
+  "destination": "/tools/speed-converter",
+  "permanent": true
+ },
+ {
+  "source": "/TSV%20to%20JSON%20Converter.html",
+  "destination": "/tools/tsv-to-json-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Temp%20Mail.html",
+  "destination": "/tools/temp-mail",
+  "permanent": true
+ },
+ {
+  "source": "/Temperature%20Converter.html",
+  "destination": "/tools/temperature-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Text%20Modifier.html",
+  "destination": "/tools/text-modifier",
+  "permanent": true
+ },
+ {
+  "source": "/Time%20Converter.html",
+  "destination": "/tools/time-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Tree-View%20JSON%20Editor.html",
+  "destination": "/tools/tree-view-json-editor",
+  "permanent": true
+ },
+ {
+  "source": "/VOLTAGE%20CONVERTER.html",
+  "destination": "/tools/voltage-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Volume%20Converter.html",
+  "destination": "/tools/volume-converter",
+  "permanent": true
+ },
+ {
+  "source": "/WebP%20to%20All%20Convertor.html",
+  "destination": "/tools/webp-to-all-convertor",
+  "permanent": true
+ },
+ {
+  "source": "/Weight%20Converter.html",
+  "destination": "/tools/weight-converter",
+  "permanent": true
+ },
+ {
+  "source": "/Word%20Counter.html",
+  "destination": "/tools/word-counter",
+  "permanent": true
+ },
+ {
+  "source": "/age-calculator.html",
+  "destination": "/tools/age-calculator",
+  "permanent": true
+ },
+ {
+  "source": "/avarage%20calculator.html",
+  "destination": "/tools/avarage-calculator",
+  "permanent": true
+ },
+ {
+  "source": "/bct-profile-maker.html",
+  "destination": "/tools/bct-profile-maker",
+  "permanent": true
+ },
+ {
+  "source": "/case%20converter.html",
+  "destination": "/tools/case-converter",
+  "permanent": true
+ },
+ {
+  "source": "/colour%20Converter.html",
+  "destination": "/tools/colour-converter",
+  "permanent": true
+ },
+ {
+  "source": "/discount-calculator.html",
+  "destination": "/tools/discount-calculator",
+  "permanent": true
+ },
+ {
+  "source": "/font%20gen.html",
+  "destination": "/tools/font-gen",
+  "permanent": true
+ },
+ {
+  "source": "/image-converter.html",
+  "destination": "/tools/image-converter",
+  "permanent": true
+ },
+ {
+  "source": "/image-to-base64.html",
+  "destination": "/tools/image-to-base64",
+  "permanent": true
+ },
+ {
+  "source": "/json%20to%20tsv.html",
+  "destination": "/tools/json-to-tsv",
+  "permanent": true
+ },
+ {
+  "source": "/loan-calculator.html",
+  "destination": "/tools/loan-calculator",
+  "permanent": true
+ },
+ {
+  "source": "/png%20to%20all%20converter.html",
+  "destination": "/tools/png-to-all-converter",
+  "permanent": true
+ },
+ {
+  "source": "/ramadan-time.html",
+  "destination": "/tools/ramadan-time",
+  "permanent": true
+ },
+ {
+  "source": "/text%20Line%20Remover.html",
+  "destination": "/tools/text-line-remover",
+  "permanent": true
+ },
+ {
+  "source": "/text%20repeater.html",
+  "destination": "/tools/text-repeater",
+  "permanent": true
+ },
+ {
+  "source": "/text%20to%20slug.html",
+  "destination": "/tools/text-to-slug",
+  "permanent": true
+ },
+ {
+  "source": "/text-utility.html",
+  "destination": "/tools/text-utility",
+  "permanent": true
+ },
+ {
+  "source": "/url%20decoder.html",
+  "destination": "/tools/url-decoder",
+  "permanent": true
+ },
+ {
+  "source": "/url%20encode.html",
+  "destination": "/tools/url-encode",
+  "permanent": true
+ },
+ {
+  "source": "/website-speed-checker.html",
+  "destination": "/tools/website-speed-checker",
+  "permanent": true
+ },
+ {
+  "source": "/website-status-checker.html",
+  "destination": "/tools/website-status-checker",
+  "permanent": true
+ },
+ {
+  "source": "/what-is-my-user-agent.html",
+  "destination": "/tools/what-is-my-user-agent",
+  "permanent": true
+ },
+ {
+  "source": "/xml%20to%20json%20came%20converter.html",
+  "destination": "/tools/xml-to-json-came-converter",
+  "permanent": true
+ },
+ {
+  "source": "/bin-checker.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/bin-finder.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/bin-share.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/cc-checker.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/cc-gen.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/phishingscan.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/random-address.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/report-form.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/threat-reporter-pro.html",
+  "destination": "/tools",
+  "permanent": false
+ },
+ {
+  "source": "/web-cloner.html",
+  "destination": "/tools",
+  "permanent": false
+ }
+]
