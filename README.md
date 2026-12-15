@@ -14,3 +14,5 @@ Professional IT-agency website + free tools for BCT IT SOLUTIONS (Bangladesh Cyb
 
 ## Env (optional — defaults are built in)
 See `.env.example`.
+
+Brand: TeamBCT / BCT IT SOLUTIONS. Pages: services, courses, shop, tools, notices, reviews, track.
