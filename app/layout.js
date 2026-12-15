@@ -1,12 +1,13 @@
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import WhatsAppButton from '@/components/WhatsAppButton';
 import { getSettings } from '@/lib/data';
 import { SITE_URL } from '@/lib/config';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: 'BCT IT SOLUTIONS — প্রফেশনাল আইটি সার্ভিস ও ফ্রি টুলস', template: '%s | BCT IT SOLUTIONS' },
+  title: { default: 'TeamBCT | BCT IT SOLUTIONS — প্রফেশনাল আইটি সার্ভিস ও ফ্রি টুলস', template: '%s | BCT IT SOLUTIONS' },
   description: 'ওয়েবসাইট, অ্যাপ, গ্রাফিক ডিজাইন, সোশ্যাল মিডিয়া ও সাইবার সিকিউরিটি সার্ভিস, সাথে ৭০+ ফ্রি অনলাইন টুলস।',
   openGraph: { type: 'website', siteName: 'BCT IT SOLUTIONS', images: ['/logo.png'] },
   icons: { icon: '/logo.png' },
@@ -25,6 +26,7 @@ export default async function RootLayout({ children }) {
         <Header name={s.site_name || 'BCT IT SOLUTIONS'} />
         <main>{children}</main>
         <Footer s={s} />
+        <WhatsAppButton number={s.whatsapp} />
       </body>
     </html>
   );

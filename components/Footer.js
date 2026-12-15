@@ -6,7 +6,7 @@ export default function Footer({ s }) {
     <footer className="ftr">
       <div className="container ftr-grid">
         <div>
-          <div className="brand"><img src="/logo.png" alt="" width="38" height="38" /><span>{s.site_name || 'BCT IT SOLUTIONS'}</span></div>
+          <div className="brand"><img src="/logo.png" alt="" width="38" height="38" /><span className="bn">TeamBCT<small>{s.site_name || 'BCT IT SOLUTIONS'}</small></span></div>
           <p className="muted">{s.about_short}</p>
           <div className="social">
             {s.telegram && <a href={s.telegram} target="_blank" rel="noopener noreferrer">Telegram</a>}
@@ -17,7 +17,12 @@ export default function Footer({ s }) {
         <div>
           <h4>লিংক</h4>
           <Link href="/services">সার্ভিস</Link>
+          <Link href="/courses">একাডেমি</Link>
+          <Link href="/shop">ডিজিটাল শপ</Link>
           <Link href="/tools">ফ্রি টুলস</Link>
+          <Link href="/notices">নোটিশ বোর্ড</Link>
+          <Link href="/reviews">রিভিউ</Link>
+          <Link href="/track">অর্ডার ট্র্যাকিং</Link>
           <Link href="/about">আমাদের সম্পর্কে</Link>
           <Link href="/contact">যোগাযোগ</Link>
           <Link href="/order">অর্ডার করুন</Link>
