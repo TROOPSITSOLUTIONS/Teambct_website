@@ -2,7 +2,8 @@ import Link from 'next/link';
 import HeroSlider from '@/components/HeroSlider';
 import ServiceCard from '@/components/ServiceCard';
 import ToolCard from '@/components/ToolCard';
-import { getBanners, getServices, getTools, getFaqs, getTestimonials, getSettings } from '@/lib/data';
+import CatalogCard from '@/components/CatalogCard';
+import { getBanners, getServices, getTools, getFaqs, getTestimonials, getSettings, getCourses, getProducts, getNotices } from '@/lib/data';
 
 const WHY = [
   ['01', 'দ্রুত ও আধুনিক', 'সর্বশেষ প্রযুক্তিতে দ্রুত লোড হওয়া ওয়েবসাইট ও অ্যাপ।'],
@@ -18,8 +19,8 @@ const STEPS = [
 ];
 
 export default async function Home() {
-  const [banners, services, tools, faqs, reviews, s] = await Promise.all([
-    getBanners(), getServices(), getTools(), getFaqs(), getTestimonials(), getSettings(),
+  const [banners, services, tools, faqs, reviews, s, courses, products, notices] = await Promise.all([
+    getBanners(), getServices(), getTools(), getFaqs(), getTestimonials(), getSettings(), getCourses(), getProducts(), getNotices(),
   ]);
   const popular = tools.filter((t) => t.is_popular).slice(0, 8);
   return (
@@ -41,6 +42,24 @@ export default async function Home() {
         <div className="center mt"><Link href="/services" className="btn btn-ghost">সব সার্ভিস দেখুন</Link></div>
       </section>
 
+      {courses.length > 0 && (
+        <section className="section alt">
+          <div className="container">
+            <div className="head"><span className="kicker">একাডেমি</span><h2>স্কিল ডেভেলপমেন্ট <span className="grad">কোর্স</span></h2><p className="muted">হাতেকলমে শিখুন, নিজের দক্ষতা বাড়ান।</p></div>
+            <div className="grid g3">{courses.slice(0, 3).map((c) => <CatalogCard key={c.id} item={c} base="courses" />)}</div>
+            <div className="center mt"><Link href="/courses" className="btn btn-ghost">সব কোর্স দেখুন</Link></div>
+          </div>
+        </section>
+      )}
+
+      {products.length > 0 && (
+        <section className="section container">
+          <div className="head"><span className="kicker">ডিজিটাল শপ</span><h2>আমাদের <span className="grad">শপ</span></h2><p className="muted">প্রয়োজনীয় ডিজিটাল প্রোডাক্ট ও প্যাকেজ।</p></div>
+          <div className="grid g3">{products.slice(0, 3).map((p) => <CatalogCard key={p.id} item={p} base="shop" />)}</div>
+          <div className="center mt"><Link href="/shop" className="btn btn-ghost">পুরো শপ দেখুন</Link></div>
+        </section>
+      )}
+
       <section className="section alt">
         <div className="container">
           <div className="head"><span className="kicker">কেন আমরা</span><h2>BCT IT SOLUTIONS কেন বেছে নেবেন?</h2></div>
@@ -60,6 +79,20 @@ export default async function Home() {
         </section>
       )}
 
+      {notices.length > 0 && (
+        <section className="section container narrow">
+          <div className="head"><span className="kicker">আপডেট</span><h2>নোটিশ বোর্ড</h2></div>
+          {notices.slice(0, 3).map((n) => (
+            <Link href="/notices" className="card notice" key={n.id}>
+              <div className="meta">{n.is_pinned && <span className="pill ok">📌 পিন করা</span>}<span className="muted small">{new Date(n.created_at).toLocaleDateString('bn-BD')}</span></div>
+              <h3>{n.title}</h3>
+              <p className="muted">{(n.body || '').slice(0, 130)}{(n.body || '').length > 130 ? '…' : ''}</p>
+            </Link>
+          ))}
+          <div className="center mt"><Link href="/notices" className="btn btn-ghost">সব নোটিশ</Link></div>
+        </section>
+      )}
+
       <section className="section alt">
         <div className="container">
           <div className="head"><span className="kicker">কাজের ধাপ</span><h2>অর্ডার করা খুব সহজ</h2></div>
@@ -71,11 +104,11 @@ export default async function Home() {
         </div>
       </section>
 
-      {reviews.length > 0 && (
-        <section className="section container">
-          <div className="head"><span className="kicker">ক্লায়েন্টদের মতামত</span><h2>তারা কী বলছেন</h2></div>
+      <section className="section container">
+        <div className="head"><span className="kicker">ক্লায়েন্টদের মতামত</span><h2>তারা কী বলছেন</h2></div>
+        {reviews.length > 0 && (
           <div className="grid g3">
-            {reviews.map((r) => (
+            {reviews.slice(0, 6).map((r) => (
               <div className="card" key={r.id}>
                 <div className="stars">{'★'.repeat(r.rating)}</div>
                 <p>“{r.text}”</p>
@@ -83,8 +116,9 @@ export default async function Home() {
               </div>
             ))}
           </div>
-        </section>
-      )}
+        )}
+        <div className="center mt"><Link href="/reviews" className="btn btn-ghost">আপনার মতামত দিন</Link></div>
+      </section>
 
       {faqs.length > 0 && (
         <section className="section container narrow" id="faq">
@@ -101,6 +135,7 @@ export default async function Home() {
           <p>আজই অর্ডার করুন বা আমাদের সাথে কথা বলুন।</p>
           <div className="row center-row">
             <Link href="/order" className="btn btn-light">অর্ডার করুন</Link>
+            <Link href="/track" className="btn btn-ghost">অর্ডার ট্র্যাক করুন</Link>
             {s.telegram && <a href={s.telegram} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Telegram চ্যানেল</a>}
           </div>
         </div>
