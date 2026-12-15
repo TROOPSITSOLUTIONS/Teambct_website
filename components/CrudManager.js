@@ -42,8 +42,8 @@ export default function CrudManager({ cfg }) {
       const v = edit[f.k];
       p[f.k] = f.t === 'number' ? (v === '' || v == null ? null : Number(v)) : f.t === 'bool' ? !!v : f.t === 'packages' ? textToPacks(v) : String(v ?? '').trim();
     });
-    if (cfg.table === 'services' || cfg.table === 'tools') {
-      p.slug = slugify(p.slug) || slugify(p.title) || (cfg.table === 'tools' ? 'tool-' : 'service-') + Math.random().toString(36).slice(2, 7);
+    if (['services', 'tools', 'courses', 'products'].includes(cfg.table)) {
+      p.slug = slugify(p.slug) || slugify(p.title) || (cfg.table + '-') + Math.random().toString(36).slice(2, 7);
       if (p.sort_order == null) p.sort_order = 100;
     } else if ('sort_order' in p && p.sort_order == null) p.sort_order = 100;
     if (cfg.table === 'tools') { p.legacy_file = p.legacy_file || null; p.external_url = p.external_url || null; }
