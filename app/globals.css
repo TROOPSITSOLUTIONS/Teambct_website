@@ -207,3 +207,5 @@ td .btn{padding:5px 12px;font-size:.8rem;margin-right:6px}
 @media(max-width:720px){.wa span{display:none}.wa{padding:14px;font-size:1.2rem}}
 @media(max-width:1100px) and (min-width:721px){.nav a:not(.btn){padding:8px 9px;font-size:.92rem}}
 .nav a:not(.btn){padding:8px 11px;font-size:.95rem}
+.brand .bn{display:flex;flex-direction:column;line-height:1.15}
+.brand .bn small{font-size:.6rem;letter-spacing:2.2px;color:var(--muted);font-weight:600;text-transform:uppercase}
