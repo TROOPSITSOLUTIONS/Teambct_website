@@ -11,13 +11,13 @@ export default async function Contact() {
         <ContactForm />
         <div className="card">
           <h3>সরাসরি যোগাযোগ</h3>
-          <div className="contact-list">
-            {s.telegram && <a href={s.telegram} target="_blank" rel="noopener noreferrer">✈️ Telegram চ্যানেল</a>}
-            {s.facebook && <a href={s.facebook} target="_blank" rel="noopener noreferrer">📘 Facebook পেজ</a>}
-            {s.whatsapp && <a href={'https://wa.me/' + s.whatsapp} target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>}
-            {s.phone && <span>📞 {s.phone}</span>}
-            {s.email && <span>✉️ {s.email}</span>}
-            {s.address && <span>📍 {s.address}</span>}
+          <div>
+            {s.telegram && <a className="ctact" href={s.telegram} target="_blank" rel="noopener noreferrer"><i className="fab fa-telegram" />Telegram চ্যানেল</a>}
+            {s.facebook && <a className="ctact" href={s.facebook} target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook-f" />Facebook পেজ</a>}
+            {s.whatsapp && <a className="ctact" href={'https://wa.me/' + s.whatsapp} target="_blank" rel="noopener noreferrer"><i className="fab fa-whatsapp" />WhatsApp</a>}
+            {s.phone && <span className="ctact"><i className="fas fa-phone" />{s.phone}</span>}
+            {s.email && <span className="ctact"><i className="fas fa-envelope" />{s.email}</span>}
+            {s.address && <span className="ctact"><i className="fas fa-location-dot" />{s.address}</span>}
           </div>
         </div>
       </div>
