@@ -1,15 +1,17 @@
 import Link from 'next/link';
 import HeroSlider from '@/components/HeroSlider';
+import HomeHero from '@/components/HomeHero';
+import ContactForm from '@/components/ContactForm';
 import ServiceCard from '@/components/ServiceCard';
 import ToolCard from '@/components/ToolCard';
 import CatalogCard from '@/components/CatalogCard';
 import { getBanners, getServices, getTools, getFaqs, getTestimonials, getSettings, getCourses, getProducts, getNotices } from '@/lib/data';
 
 const WHY = [
-  ['01', 'দ্রুত ও আধুনিক', 'সর্বশেষ প্রযুক্তিতে দ্রুত লোড হওয়া ওয়েবসাইট ও অ্যাপ।'],
-  ['02', 'নিরাপত্তা আগে', 'সাইবার সিকিউরিটির দক্ষতা আছে বলেই আমাদের কাজ নিরাপদ।'],
-  ['03', 'মোবাইল ফ্রেন্ডলি', 'সব ডিজাইন ফোন, ট্যাবলেট ও কম্পিউটারে সুন্দরভাবে চলে।'],
-  ['04', 'পাশে থাকা সাপোর্ট', 'ডেলিভারির পরেও প্রয়োজনে আমরা পাশে আছি।'],
+  ['fa-bolt', 'দ্রুত ও আধুনিক', 'সর্বশেষ প্রযুক্তিতে দ্রুত লোড হওয়া ওয়েবসাইট ও অ্যাপ।'],
+  ['fa-shield-halved', 'নিরাপত্তা আগে', 'সাইবার সিকিউরিটির দক্ষতা আছে বলেই আমাদের কাজ নিরাপদ।'],
+  ['fa-mobile-screen', 'মোবাইল ফ্রেন্ডলি', 'সব ডিজাইন ফোন, ট্যাবলেট ও কম্পিউটারে সুন্দরভাবে চলে।'],
+  ['fa-headset', 'পাশে থাকা সাপোর্ট', 'ডেলিভারির পরেও প্রয়োজনে আমরা পাশে আছি।'],
 ];
 const STEPS = [
   ['১', 'সার্ভিস বেছে নিন', 'আপনার প্রয়োজন অনুযায়ী সার্ভিস ও প্যাকেজ বাছাই করুন।'],
@@ -25,19 +27,24 @@ export default async function Home() {
   const popular = tools.filter((t) => t.is_popular).slice(0, 8);
   return (
     <>
-      <HeroSlider slides={banners} />
+      <HomeHero
+        phrases={services.map((x) => x.title)}
+        stats={[[services.length, 'সার্ভিস'], [tools.length + '+', 'ফ্রি টুল'], [courses.length, 'কোর্স']]}
+        s={s}
+      />
 
-      <div className="container">
-        <div className="stats">
-          <div><b>{services.length}</b><span>প্রফেশনাল সার্ভিস</span></div>
-          <div><b>{tools.length}+</b><span>ফ্রি অনলাইন টুলস</span></div>
-          <div><b>100%</b><span>মোবাইল ফ্রেন্ডলি</span></div>
-          <div><b>24/7</b><span>অনলাইন অর্ডার</span></div>
-        </div>
-      </div>
+      <div className="trust"><div className="container trust-in">
+        <span><i className="fas fa-code" /> ওয়েব ও অ্যাপ ডেভেলপমেন্ট</span>
+        <span><i className="fas fa-shield-halved" /> সাইবার সিকিউরিটি</span>
+        <span><i className="fas fa-graduation-cap" /> স্কিল কোর্স</span>
+        <span><i className="fas fa-toolbox" /> ফ্রি অনলাইন টুলস</span>
+        <span><i className="fas fa-location-dot" /> অর্ডার ট্র্যাকিং</span>
+      </div></div>
 
-      <section className="section container">
-        <div className="head"><span className="kicker">আমাদের সেবা</span><h2>আমরা যা <span className="grad">যা করি</span></h2><p className="muted">আপনার ব্যবসার ডিজিটাল প্রয়োজনের সবকিছু এক জায়গায়।</p></div>
+      {banners.length > 0 && <HeroSlider slides={banners} />}
+
+      <section className="section container" id="services">
+        <div className="head"><span className="kicker">আমাদের সেবা</span><h2>আমরা <span className="grad">যা করি</span></h2><p className="muted">আপনার ব্যবসার ডিজিটাল প্রয়োজনের সবকিছু এক জায়গায়।</p></div>
         <div className="grid g3">{services.map((x) => <ServiceCard key={x.id} s={x} />)}</div>
         <div className="center mt"><Link href="/services" className="btn btn-ghost">সব সার্ভিস দেখুন</Link></div>
       </section>
@@ -65,7 +72,7 @@ export default async function Home() {
           <div className="head"><span className="kicker">কেন আমরা</span><h2>BCT IT SOLUTIONS কেন বেছে নেবেন?</h2></div>
           <div className="grid g4">
             {WHY.map(([i, t, d]) => (
-              <div className="card" key={t}><div className="pt">{i}</div><h3>{t}</h3><p className="muted">{d}</p></div>
+              <div className="card" key={t}><div className="pt"><i className={"fas " + i} /></div><h3>{t}</h3><p className="muted">{d}</p></div>
             ))}
           </div>
         </div>
@@ -84,7 +91,7 @@ export default async function Home() {
           <div className="head"><span className="kicker">আপডেট</span><h2>নোটিশ বোর্ড</h2></div>
           {notices.slice(0, 3).map((n) => (
             <Link href="/notices" className="card notice" key={n.id}>
-              <div className="meta">{n.is_pinned && <span className="pill ok">📌 পিন করা</span>}<span className="muted small">{new Date(n.created_at).toLocaleDateString('bn-BD')}</span></div>
+              <div className="meta">{n.is_pinned && <span className="pill ok"><i className="fas fa-thumbtack" /> পিন করা</span>}<span className="muted small">{new Date(n.created_at).toLocaleDateString('bn-BD')}</span></div>
               <h3>{n.title}</h3>
               <p className="muted">{(n.body || '').slice(0, 130)}{(n.body || '').length > 130 ? '…' : ''}</p>
             </Link>
@@ -128,6 +135,22 @@ export default async function Home() {
           ))}
         </section>
       )}
+
+      <section className="section container" id="contact">
+        <div className="head"><span className="kicker">যোগাযোগ</span><h2>আমাদের সাথে <span className="grad">কথা বলুন</span></h2></div>
+        <div className="grid g2 top">
+          <ContactForm />
+          <div className="card">
+            <h3>সরাসরি যোগাযোগ</h3>
+            {s.telegram && <a className="ctact" href={s.telegram} target="_blank" rel="noopener noreferrer"><i className="fab fa-telegram" />Telegram চ্যানেল</a>}
+            {s.facebook && <a className="ctact" href={s.facebook} target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook-f" />Facebook পেজ</a>}
+            {s.whatsapp && <a className="ctact" href={'https://wa.me/' + s.whatsapp} target="_blank" rel="noopener noreferrer"><i className="fab fa-whatsapp" />WhatsApp</a>}
+            {s.phone && <span className="ctact"><i className="fas fa-phone" />{s.phone}</span>}
+            {s.email && <span className="ctact"><i className="fas fa-envelope" />{s.email}</span>}
+            {s.address && <span className="ctact"><i className="fas fa-location-dot" />{s.address}</span>}
+          </div>
+        </div>
+      </section>
 
       <section className="container">
         <div className="cta">
