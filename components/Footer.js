@@ -6,12 +6,12 @@ export default function Footer({ s }) {
     <footer className="ftr">
       <div className="container ftr-grid">
         <div>
-          <div className="brand"><img src="/logo.png" alt="" width="38" height="38" /><span className="bn">TeamBCT<small>{s.site_name || 'BCT IT SOLUTIONS'}</small></span></div>
+          <div className="brand-logo-wrap"><img src="/logo.png" alt="" className="brand-logo-img" width="30" height="30" /><span className="brand-title">TeamBCT<small>{s.site_name || 'BCT IT SOLUTIONS'}</small></span></div>
           <p className="muted">{s.about_short}</p>
           <div className="social">
-            {s.telegram && <a href={s.telegram} target="_blank" rel="noopener noreferrer">Telegram</a>}
-            {s.facebook && <a href={s.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>}
-            {s.whatsapp && <a href={'https://wa.me/' + s.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a>}
+            {s.telegram && <a href={s.telegram} target="_blank" rel="noopener noreferrer"><i className="fab fa-telegram" /> Telegram</a>}
+            {s.facebook && <a href={s.facebook} target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook" /> Facebook</a>}
+            {s.whatsapp && <a href={'https://wa.me/' + s.whatsapp} target="_blank" rel="noopener noreferrer"><i className="fab fa-whatsapp" /> WhatsApp</a>}
           </div>
         </div>
         <div>
@@ -29,9 +29,9 @@ export default function Footer({ s }) {
         </div>
         <div>
           <h4>যোগাযোগ</h4>
-          {s.phone && <span>📞 {s.phone}</span>}
-          {s.email && <span>✉️ {s.email}</span>}
-          {s.address && <span>📍 {s.address}</span>}
+          {s.phone && <span><i className="fas fa-phone" /> {s.phone}</span>}
+          {s.email && <span><i className="fas fa-envelope" /> {s.email}</span>}
+          {s.address && <span><i className="fas fa-location-dot" /> {s.address}</span>}
           {!s.phone && !s.email && !s.address && <span className="muted">অর্ডার বা প্রশ্নের জন্য যোগাযোগ পেজে মেসেজ পাঠান।</span>}
         </div>
         <div>
